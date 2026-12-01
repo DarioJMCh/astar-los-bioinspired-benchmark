@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this software."
+title: "astar-los-bioinspired-benchmark: code and per-run data for 'Balancing Path Quality and Computational Cost'"
+version: "1.4"
+license: MIT
+repository-code: "https://github.com/DarioJMCh/astar-los-bioinspired-benchmark"
+keywords: [path planning, A*, line-of-sight, Theta*, bio-inspired metaheuristics, differential evolution, Moving AI benchmark]
+authors:
+  - family-names: "Mendoza-Chipantasi"
+    given-names: "Darío"
+    orcid: "https://orcid.org/0000-0002-7098-8507"
+    affiliation: "Universidad de las Fuerzas Armadas ESPE; GIIRA, Universidad Politécnica Salesiana"
+  - family-names: "Zambrano-Abad"
+    given-names: "Julio"
+    orcid: "https://orcid.org/0000-0002-2935-8458"
+    affiliation: "GIIRA, Universidad Politécnica Salesiana"
